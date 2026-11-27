@@ -1,0 +1,2 @@
+#change file name to appropriate srt file
+ffmpeg -i barbervsai.srt -f ass - | sed '/^Dialogue:/s/\(.*,,\)\(.*\)/\1\U\2/' > barbervsai.ass
