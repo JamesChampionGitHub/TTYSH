@@ -1,0 +1,50 @@
+python3 - squirrelvsai.ass <<'PY'
+import sys
+from pathlib import Path
+
+source = Path(sys.argv[1])
+
+colours = [
+    "00FFFF",  # Yellow
+    "FFFF00",  # Cyan
+    "00FF00",  # Green
+    "B469FF",  # Pink
+    "00A5FF",  # Orange
+    "FFFFFF"   # White
+]
+
+output = []
+index = 0
+
+for line in source.read_text(encoding="utf-8-sig").splitlines():
+    if line.startswith("PlayResX:"):
+        line = "PlayResX: 1920"
+    elif line.startswith("PlayResY:"):
+        line = "PlayResY: 1080"
+
+    if line.startswith("Dialogue:"):
+        parts = line.split(",", 9)
+        if len(parts) == 10:
+            colour = colours[index % len(colours)]
+
+            tags = (
+                r"{\fnDejaVu Sans\b1\fs80"
+                r"\alpha&H00&"
+                r"\1c&H" + colour + "&"
+                r"\3c&H000000&"
+                r"\bord6\shad0\an2"
+                r"\fscx85\fscy85"
+                r"\t(0,70,\fscx115\fscy115)"
+                r"\t(70,140,\fscx100\fscy100)}"
+            )
+
+            parts[9] = tags + parts[9].upper()
+            line = ",".join(parts)
+            index += 1
+
+    output.append(line)
+
+destination = source.with_name(source.stem + "_enhanced.ass")
+destination.write_text("\n".join(output) + "\n", encoding="utf-8")
+print(f"Saved: {destination}")
+PY
