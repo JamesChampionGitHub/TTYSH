@@ -1,0 +1,2 @@
+#command that creates speech to text
+whisper "barbervsai.mp4" --model medium --language English --word_timestamps True --max_words_per_line 1 --output_format all
