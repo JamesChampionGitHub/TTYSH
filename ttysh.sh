@@ -429,6 +429,7 @@ sudo pacman --needed --noconfirm -Syu \
 	terminus-font \
 	kdenlive \
 	python-openai-whisper \
+	openai-codex \
 	obs-studio \
 	gimp \
 	reflector
@@ -2086,6 +2087,7 @@ printf "\n%s" ""
 					terminus-font \
 					kdenlive \
 					python-openai-whisper \
+					openai-codex \
 					obs-studio \
 					gimp \
 					reflector
