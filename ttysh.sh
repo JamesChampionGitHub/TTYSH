@@ -430,6 +430,7 @@ sudo pacman --needed --noconfirm -Syu \
 	kdenlive \
 	python-openai-whisper \
 	openai-codex \
+	openai-codex-voice \
 	obs-studio \
 	gimp \
 	reflector
@@ -2088,6 +2089,7 @@ printf "\n%s" ""
 					kdenlive \
 					python-openai-whisper \
 					openai-codex \
+					openai-codex-voice \
 					obs-studio \
 					gimp \
 					reflector
