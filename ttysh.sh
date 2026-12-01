@@ -449,6 +449,7 @@ makepkg -si --noconfirm
 
 yay -Sua --noconfirm
 	installed=(
+	"google-chrome"
 	"devour"
 	"swayhide"
 	"xkbset"
@@ -2100,6 +2101,7 @@ printf "\n%s" ""
 				printf "\n\n%s\n" "Updating the Arch Linux AUR..."
 				yay -Sua
 				installed=(
+				"google-chrome"
 				"devour"
 				"swayhide"
 				"xkbset"
