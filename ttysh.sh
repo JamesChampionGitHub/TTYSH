@@ -450,6 +450,7 @@ makepkg -si --noconfirm
 yay -Sua --noconfirm
 	installed=(
 	"google-chrome"
+	"claude-code"
 	"devour"
 	"swayhide"
 	"xkbset"
@@ -2102,6 +2103,7 @@ printf "\n%s" ""
 				yay -Sua
 				installed=(
 				"google-chrome"
+				"claude-code"
 				"devour"
 				"swayhide"
 				"xkbset"
