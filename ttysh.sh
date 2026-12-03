@@ -431,6 +431,7 @@ sudo pacman --needed --noconfirm -Syu \
 	python-openai-whisper \
 	openai-codex \
 	openai-codex-voice \
+	cronie \
 	obs-studio \
 	gimp \
 	reflector
@@ -2092,6 +2093,7 @@ printf "\n%s" ""
 					python-openai-whisper \
 					openai-codex \
 					openai-codex-voice \
+					cronie \
 					obs-studio \
 					gimp \
 					reflector
