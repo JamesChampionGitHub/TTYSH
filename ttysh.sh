@@ -440,6 +440,7 @@ sudo pacman --needed --noconfirm -Syu \
 
 sudo systemctl enable --now NetworkManager.service
 sudo systemctl enable --now reflector.timer
+sudo systemctl enable --now cronie.service
 
 # install yay package manager
 
@@ -2100,6 +2101,7 @@ printf "\n%s" ""
 
 					sudo systemctl enable --now NetworkManager.service
 					sudo systemctl enable --now reflector.timer
+					sudo systemctl enable --now cronie.service
 
 				printf "\n\n%s\n" "Updating the Arch Linux AUR..."
 				yay -Sua
