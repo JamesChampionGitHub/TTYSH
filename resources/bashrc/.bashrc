@@ -28,6 +28,9 @@ alias ttysh='/home/"$USER"/ttysh/./ttysh.sh'
 # Lynx
 alias lynx='lynx -cfg=/home/"$USER"/.config/lynx/lynx.cfg'
 
+# Chrome
+alias g='google-chrome-stable'
+
 # Quit pane
 alias q='exit'
 
