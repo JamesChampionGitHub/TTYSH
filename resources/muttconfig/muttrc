@@ -2,6 +2,8 @@ set alias_file = "/home/"$USER"/.config/mutt/aliases"
 source $alias_file
 set folder = "imaps://"
 set smtp_url = "smtp://"
+set imap_pass=""
+set smtp_pass=""
 
 set from = ""
 set realname = ""
