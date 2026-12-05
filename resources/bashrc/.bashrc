@@ -31,6 +31,9 @@ alias lynx='lynx -cfg=/home/"$USER"/.config/lynx/lynx.cfg'
 # Chrome
 alias g='google-chrome-stable'
 
+# Codex
+alias a="codex"
+
 # Quit pane
 alias q='exit'
 
