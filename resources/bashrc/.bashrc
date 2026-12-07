@@ -34,6 +34,9 @@ alias g='google-chrome-stable'
 # Codex
 alias a="codex"
 
+# Claude Code
+alias ac="claude"
+
 # Quit pane
 alias q='exit'
 
