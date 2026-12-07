@@ -37,6 +37,9 @@ alias a="codex"
 # Claude Code
 alias ac="claude"
 
+# Antigravity
+alias ag="agy"
+
 # Quit pane
 alias q='exit'
 
