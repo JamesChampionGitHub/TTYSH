@@ -453,6 +453,7 @@ yay -Sua --noconfirm
 	installed=(
 	"google-chrome"
 	"claude-code"
+	"antigravity-cli"
 	"devour"
 	"swayhide"
 	"xkbset"
@@ -2108,6 +2109,7 @@ printf "\n%s" ""
 				installed=(
 				"google-chrome"
 				"claude-code"
+				"antigravity-cli"
 				"devour"
 				"swayhide"
 				"xkbset"
