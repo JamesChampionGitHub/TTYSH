@@ -40,6 +40,9 @@ alias ac="claude"
 # Antigravity
 alias ag="agy"
 
+# Grok Build
+alias ab='grok'
+
 # Quit pane
 alias q='exit'
 
