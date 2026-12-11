@@ -43,6 +43,9 @@ alias ag="agy"
 # Grok Build
 alias ab='grok'
 
+# Freebuff
+alias af='freebuff'
+
 # Quit pane
 alias q='exit'
 
