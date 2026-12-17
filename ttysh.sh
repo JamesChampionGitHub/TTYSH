@@ -139,6 +139,7 @@ Note: to see i3 and sway key bindings look for "i3 and sway keybindings help" in
 	Backup/
 
 		*NOTE: RUN THE disk formatting ON REMOVABLE MEDIA BEFORE MAKING YOUR BACKUPS
+		*NOTE: TO RUN TTYSH IN SUDO SU YOU NEED TO RUN THE FOLLOWING COMMAND: cd /home/"$SUDO_USER"/ttysh && ./ttysh.sh
 
 		stop! first run ttysh as sudo su!: (di)sk formatting and setting up removable media/
 
